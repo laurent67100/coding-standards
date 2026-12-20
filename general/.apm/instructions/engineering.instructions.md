@@ -15,8 +15,8 @@ imports across repo boundaries.
 cross-repo change an explicit version bump instead of a silent edit.
 
 ## Strictly typed
-No escape hatches from the type system (`any`, raw `Object`, unchecked casts) unless the
-code says why. Data structures crossing a boundary (HTTP, storage, messages) are typed.
+No `any`, no raw `Object`, no unchecked casts. Data structures crossing a boundary (HTTP,
+storage, messages) are typed; when a shape is genuinely unknown, use `unknown` and narrow it.
 *Why:* types are the cheapest documentation and the earliest test.
 
 ## Tested and green

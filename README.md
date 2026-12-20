@@ -37,8 +37,8 @@ version: 1.0.0
 targets: [claude]
 dependencies:
   apm:
-    - laurent67100/coding-standards/angular#v1.1.0      # pulls in general too
-    - laurent67100/coding-standards/web-design#v1.1.0
+    - laurent67100/coding-standards/angular#v1.2.0      # pulls in general too
+    - laurent67100/coding-standards/web-design#v1.2.0
 ```
 
 Then:
@@ -49,8 +49,8 @@ apm audit --ci     # CI: fails if a generated rule was edited by hand
 apm update         # later: move to a newer tagged version, review the diff, commit
 ```
 
-Core principles are always loaded by the agent; narrower rules (for example accessibility)
-load only when it works on matching files.
+Rules without an `applyTo` are loaded at the start of every agent session; a rule with an
+`applyTo` glob loads only once the agent opens a matching file.
 
 The project keeps only what is specific to it in its own `CONSTITUTION.md` (for example
 "the backend is the single source of data"), and its `CLAUDE.md` imports that file.

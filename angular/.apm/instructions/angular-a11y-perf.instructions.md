@@ -1,6 +1,5 @@
 ---
 description: Accessibility and performance rules for Angular templates and components
-applyTo: "src/**/*.{html,ts,scss}"
 ---
 
 # Accessibility and performance (base)
