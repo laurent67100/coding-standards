@@ -13,13 +13,16 @@ dependency. Updating the rules is a reviewed version bump, not a copy-paste.
 ```
 general            principles for every repo, any language
    └── angular     modern Angular rules (depends on general)
-         └── <project>/CONSTITUTION.md   what is specific to one project
+web-design         visual design and content rules for websites (framework-agnostic)
+
+<project>/CONSTITUTION.md   what is specific to one project
 ```
 
 | Package | What it covers |
 |---|---|
 | [`general`](general/.apm/instructions) | Polyrepo with published contracts, strict typing, green builds, written decisions (ADRs) |
 | [`angular`](angular/.apm/instructions) | Standalone components, signals, zoneless + OnPush, signal forms, NgRx Signal Store, SSR/hydration safety, accessibility and performance budgets |
+| [`web-design`](web-design/.apm/instructions) | Pages that don't look AI-generated: let the layout explain, never invent numbers, don't stack the usual patterns, check with [Design Slop Cop](https://github.com/AdrianKrebs/design-slop-cop). Based on [daily.dev's benchmark of 1,100 AI-built pages](https://daily.dev/blog/how-to-make-website-not-look-ai-generated/) |
 
 Every rule states **what** and **why**, so it can be challenged on its reasoning rather
 than followed by habit.
@@ -34,7 +37,8 @@ version: 1.0.0
 targets: [claude]
 dependencies:
   apm:
-    - laurent67100/coding-standards/angular#v1.0.0   # pulls in general too
+    - laurent67100/coding-standards/angular#v1.1.0      # pulls in general too
+    - laurent67100/coding-standards/web-design#v1.1.0
 ```
 
 Then:

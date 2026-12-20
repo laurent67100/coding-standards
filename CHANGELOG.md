@@ -2,6 +2,13 @@
 
 All notable changes to these rule packages. Versions are git tags (`vX.Y.Z`).
 
+## [1.1.0] - 2026-12-20
+
+### Added
+- `web-design` package: let the layout do the explaining, never invent content, don't
+  stack common AI-look patterns, derive identity from the project, check pages with
+  Design Slop Cop (pinned commit). Based on daily.dev's benchmark of 1,100 AI-built pages.
+
 ## [1.0.0] - 2026-12-20
 
 ### Added
