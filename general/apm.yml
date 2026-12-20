@@ -1,0 +1,7 @@
+name: general
+version: 1.0.0
+description: Engineering principles that apply to every repository, any language
+author: Laurent Villemin
+license: MIT
+dependencies:
+  apm: []

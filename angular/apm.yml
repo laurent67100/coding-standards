@@ -1,0 +1,8 @@
+name: angular
+version: 1.0.0
+description: Shared rules for modern Angular (22+) applications and libraries
+author: Laurent Villemin
+license: MIT
+dependencies:
+  apm:
+    - ../general
