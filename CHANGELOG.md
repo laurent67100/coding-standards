@@ -2,6 +2,28 @@
 
 All notable changes to these rule packages. Versions are git tags (`vX.Y.Z`).
 
+## [2.0.0] - 2026-12-26
+
+### Changed (breaking)
+- `angular`: file names carry their kind again (`card.component.ts`, `contact.service.ts`); 1.x
+  asked for `home.ts`. Class names don't change.
+
+### Removed (breaking)
+- `general`: "Polyrepo, published contracts". It is an architecture choice, so it belongs to the
+  projects that made it.
+
+### Added
+- `general`: simple first, small changes, stated assumptions, tests that can fail for a good
+  reason, deprecation, credit for AI help (`Assisted-by`). The rules govern new code.
+- `angular`: separate `.html` and `.scss` files, `host` instead of `@HostBinding`/`@HostListener`,
+  signal queries instead of `querySelector`, no method calls in bindings, names in the code.
+- `angular`: component styles (theme variables, when to use grid or flexbox).
+
+### Clarified
+- `general`: only exported helpers that hold logic need a unit test; run the full suite once, at
+  the end.
+- `angular`: when state deserves a signal store, and when a manual subscription is acceptable.
+
 ## [1.2.0] - 2026-12-20
 
 ### Changed
